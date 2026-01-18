@@ -5,4 +5,3 @@ Table of contents:
 - [[Ores|List of Ores]]
 - [[Items|List of Items]]
 - [[Weapons|List of Weapons]]
-- [[Crafting Recipes|Crafting Recipes]]
