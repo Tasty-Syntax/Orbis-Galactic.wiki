@@ -7,3 +7,7 @@ There are currently 7 Colors of lightsabers in the mod:
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/79ee6813-70d8-4593-9021-65ed374dfe28" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/6ee764c1-f78b-47b6-a1eb-1102a5239868" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/96663021-d219-4e84-bbd3-9e566932648f" />
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/42ff9e29-a4b2-4abd-bfcb-702630dad59e" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e0ce383b-f1a3-4493-ba06-f7e54f2326e3" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/bcf4c03c-2dc5-419b-82db-971a19cb1e07" />
