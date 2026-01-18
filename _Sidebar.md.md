@@ -1,5 +1,5 @@
 # Orbis Galactic
-Here is a table of contents:
+Table of contents:
 - [[Space Travel|Space Travel]]
 - [[Planets|List of Planets]]
 - [[Ores|List of Ores]]
