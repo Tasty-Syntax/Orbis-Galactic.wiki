@@ -1,1 +1,1 @@
-T
+- [[Kyber Crystal Ore|Kyber Crystal Ore]]
