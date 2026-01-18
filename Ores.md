@@ -1,1 +1,1 @@
-Test
+- [[Ores/Kyber Ore]]
