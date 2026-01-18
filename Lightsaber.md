@@ -1,6 +1,6 @@
 There are currently 7 Colors of lightsabers in the mod:
 
-<img width="256" height="256" alt="OrbisGalactic_Lightsaber_Blue" src="https://github.com/user-attachments/assets/21c11447-7341-4382-b1dc-39cd3b1d6263" />
+<img width="128" height="128" alt="OrbisGalactic_Lightsaber_Blue" src="https://github.com/user-attachments/assets/21c11447-7341-4382-b1dc-39cd3b1d6263" />
 <img width="256" height="256" alt="OrbisGalactic_Lightsaber_Gold" src="https://github.com/user-attachments/assets/e1319b32-46ae-4edf-9ab6-5902220a403c" />
 <img width="256" height="256" alt="OrbisGalactic_Lightsaber_Green" src="https://github.com/user-attachments/assets/0c41a859-83c4-4760-a8d3-cd01282bbd2a" />
 <img width="256" height="256" alt="OrbisGalactic_Lightsaber_Purple" src="https://github.com/user-attachments/assets/302db6a4-3ec1-428e-b3dc-7ffb0af161e1" />
