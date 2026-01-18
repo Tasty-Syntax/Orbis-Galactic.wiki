@@ -2,6 +2,7 @@ There are currently 7 colors of lightsabers in the mod with 2 different hilt var
 
 # Anakin Skywalker Hilt: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/42ff9e29-a4b2-4abd-bfcb-702630dad59e" />
+<br>
 # Luke Skywalker Hilt: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e0ce383b-f1a3-4493-ba06-f7e54f2326e3" />
 # Blue Lightsaber (Anakin Version) <br>
