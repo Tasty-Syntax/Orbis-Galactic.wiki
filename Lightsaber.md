@@ -1,13 +1,25 @@
 There are currently 7 Colors of lightsabers in the mod:
 
 Blue: <br>
-
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/c8a0dcb7-32c5-4f43-a582-99426a084da6" />
+<br>
+Red: <br>
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e9de9562-6e06-47bd-a36b-9fc8874b2dee" />
+<br>
+Blue: <br>
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/c8a0dcb7-32c5-4f43-a582-99426a084da6" />
+<br>
+Red: <br>
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e9de9562-6e06-47bd-a36b-9fc8874b2dee" />
+<br>
+Blue: <br>
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/c8a0dcb7-32c5-4f43-a582-99426a084da6" />
 <br>
 Red: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e9de9562-6e06-47bd-a36b-9fc8874b2dee" />
 <br>
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/c8a0dcb7-32c5-4f43-a582-99426a084da6" />
+
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/33ca41ed-1b21-4d8d-8cca-c03559cd16f3" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/a5062c2b-4cb1-400f-8b80-a221d1152c40" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/79ee6813-70d8-4593-9021-65ed374dfe28" />
