@@ -13,6 +13,7 @@ There are currently 7 colors of lightsabers in the mod with 2 different hilt var
 # Blue: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/c8a0dcb7-32c5-4f43-a582-99426a084da6" />
 <br>
+
 # Red: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e9de9562-6e06-47bd-a36b-9fc8874b2dee" />
 <br>
