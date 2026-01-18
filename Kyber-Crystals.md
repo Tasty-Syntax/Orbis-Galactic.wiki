@@ -23,8 +23,8 @@ The crystals can be crafted at the Arcanist's Workbench with Kyber Crystals mine
 
 # Orange Kyber Crystal: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e51fe71d-dfd4-4f94-98fe-465306876c60" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/41d00b94-7dcb-4559-8133-40ba73285391" />
+<img width="256" height="300" alt="image" src="https://github.com/user-attachments/assets/41d00b94-7dcb-4559-8133-40ba73285391" />
 
 # White Kyber Crystal: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/b54c70c5-b32e-402a-8148-b716f4c80b21" />
-<img width="256" height="512" alt="image" src="https://github.com/user-attachments/assets/11cdde47-111c-4ae3-8d29-96e7d8b0007f" />
+<img width="256" height="340" alt="image" src="https://github.com/user-attachments/assets/11cdde47-111c-4ae3-8d29-96e7d8b0007f" />
