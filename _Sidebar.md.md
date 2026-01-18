@@ -1,4 +1,6 @@
-## Getting Started
-- [[Overview|Getting-Started]]
-- [[Installation|Getting-Started/Installation]]
-- [[Configuration|Getting-Started/Configuration]]
+# Welcome to Orbis Galactic
+##here is a table of contents:
+- [[Ores|List of Ores]]
+- [[Space Travel|Space Travel]]
+- [[Weapons|List of Weapons]]
+- [[Crafting Recipes|Crafting Recipes]]
