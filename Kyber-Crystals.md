@@ -10,8 +10,8 @@ The crystals can be crafted at the Arcanist's Workbench with Kyber Crystals mine
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/ac8a0ed8-9ed3-4bb8-93e2-74afeca99115" />
 
 # Red Kyber Crystal: <br>
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/adca3a08-2e44-4e32-a553-43173f567d10" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/4e5fe70e-ac8c-4e2c-8851-67598db18fb2" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/adca3a08-2e44-4e32-a553-43173f567d10" />
 
 #Gold Kyber Crystal: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/f7cb646e-31de-45f0-85ad-3e2db23bbd75" />
@@ -27,4 +27,4 @@ The crystals can be crafted at the Arcanist's Workbench with Kyber Crystals mine
 
 # White Kyber Crystal: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/b54c70c5-b32e-402a-8148-b716f4c80b21" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/11cdde47-111c-4ae3-8d29-96e7d8b0007f" />
+<img width="256" height="512" alt="image" src="https://github.com/user-attachments/assets/11cdde47-111c-4ae3-8d29-96e7d8b0007f" />
