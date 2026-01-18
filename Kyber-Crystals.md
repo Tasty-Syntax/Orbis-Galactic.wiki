@@ -1,5 +1,5 @@
 The mod currently adds all of the main colors of kyber crystals present in the star wars movies / series.
-The crystals can be crafted at the Arcanist's Workbench with Clear Kyber Crystals mined from [[Kyber Ore|Kyber Ore]]
+The crystals can be crafted at the Arcanist's Workbench with **Clear Kyber Crystals** mined from [[Kyber Ore|Kyber Ore]]
 
 # Blue Kyber Crystal: <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/cb493eaf-3e61-4c82-9fb0-814f0d9b4397" />
