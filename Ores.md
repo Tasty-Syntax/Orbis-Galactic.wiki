@@ -1,1 +1,1 @@
-- [[Ores|Kyber Ore]]
+- [[Kyber Ore|Kyber Ore]]
