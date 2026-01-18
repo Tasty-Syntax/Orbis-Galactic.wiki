@@ -1,4 +1,4 @@
-# Welcome to Orbis Galactic
+# Orbis Galactic
 Here is a table of contents:
 - [[Space Travel|Space Travel]]
 - [[Planets|List of Planets]]
