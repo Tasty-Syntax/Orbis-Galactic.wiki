@@ -1,1 +1,1 @@
-- [[Lightsabers/Lightsaber]]
+- [[Lightsabers|Lightsaber]]
