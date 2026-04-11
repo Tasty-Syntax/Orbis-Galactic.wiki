@@ -2,6 +2,7 @@
 Table of contents:
 - [[Home|Home]]
 - [[Space Travel|Space Travel]]
+- [[Hub Ship]
 - [[Planets|List of Planets]]
 - [[Ores|List of Ores]]
 - [[Items|List of Items]]
