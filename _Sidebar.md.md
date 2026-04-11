@@ -10,8 +10,8 @@ Table of contents:
 <ul>
   <li>[[Hub Ship]]
     <ul>
-      <li>[[Bridge]]</li>
-      <li>Sub-page two</li>
+      <li>[[Hangar]]</li>
+      <li>[[Hangar]]</li>
     </ul>
 </li>
 </ul>
