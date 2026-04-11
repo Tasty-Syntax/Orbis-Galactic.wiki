@@ -2,3 +2,7 @@
 - [[Lightsaber Hilts|Lightsaber Hilts]]
 - [[Memory Crystal]]
 - [[Force Holocron]]
+- [[Ship Call Beacon]]
+- [[Bounty Board]]
+- [[Saber Forge]]
+- [[Saber Hilt Bench]]
