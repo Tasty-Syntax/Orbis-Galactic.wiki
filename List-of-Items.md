@@ -1,3 +1,4 @@
 - [[Kyber Crystals|Kyber Crystals]]
 - [[Lightsaber Hilts|Lightsaber Hilts]]
 - [[Memory Crystal]]
+- [[Force Holocron]]
