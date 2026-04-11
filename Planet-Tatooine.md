@@ -7,13 +7,13 @@ Tatooine is a remote, arid desert world defined by its twin suns and relentless 
 # Biomes:
 
 ## Canyons
-<img width="1920" height="1080" alt="Hytale2026-04-11_13-49-34" src="https://github.com/user-attachments/assets/6e45b6ab-36a5-4a5b-a22f-c3d3ebc3fa98" />
+<img width="700" height="300" alt="Hytale2026-04-11_13-49-34" src="https://github.com/user-attachments/assets/6e45b6ab-36a5-4a5b-a22f-c3d3ebc3fa98" />
 
 ## Rocky Hills
-<img width="1920" height="1080" alt="Hytale2026-04-11_13-42-54" src="https://github.com/user-attachments/assets/929b605b-ee62-430e-ad97-c0260cddaabe" />
+<img width="700" height="300" alt="Hytale2026-04-11_13-42-54" src="https://github.com/user-attachments/assets/929b605b-ee62-430e-ad97-c0260cddaabe" />
 
 ## Sand Flats
-<img width="1920" height="1080" alt="Hytale2026-04-11_13-46-53" src="https://github.com/user-attachments/assets/dee697ee-6977-41d2-9bc5-e0fd9da00f86" />
+<img width="700" height="300" alt="Hytale2026-04-11_13-46-53" src="https://github.com/user-attachments/assets/dee697ee-6977-41d2-9bc5-e0fd9da00f86" />
 
 
 At the heart of its sparse civilization lies Mos Eisley, a lawless spaceport notorious across the galaxy as a hub for smugglers, bounty hunters, and black market dealings. Towering [[Jawa Sandcrawlers]] roam the deserts, operated by nomadic scavengers who harvest and trade salvaged technology from the planet’s wreckage-strewn wastes. Beyond the fringes of settlement, [[Tusken Raiders]] establish hidden camps among the dunes, fiercely territorial and adapted to the brutal environment, often clashing with outsiders who trespass on their land.
