@@ -7,13 +7,14 @@ Table of contents:
 <ul>
   <li>[[Space Travel|Space Travel]]
 </ul>
-<ul>
+ <ul>
   <li>[[Hub Ship]]
     <ul>
-      <li>[[Mos Eisley]]</li>
-      <li>[[Jawa Sandcrawler]]</li>
-      <li>[[Tusken Raiders]]</li>
-      <li>[[]]</li>
+      <li>[[Galactic Trade Central]]</li>
+      <li>[[Crew Quarters]]</li>
+      <li>[[Old Hangar]]</li>
+      <li>[[Ship Navigation|Navigation Control Room]]</li>
+      <li>[[Bridge|Ship Bridge]]</li>
     </ul>
 </li>
 </ul>
@@ -24,15 +25,13 @@ Table of contents:
       <ul>
   <li>[[Tatooine|Planet Tatooine]]
     <ul>
-      <li>[[Galactic Trade Central]]</li>
-      <li>[[Crew Quarters]]</li>
-      <li>[[Old Hangar]]</li>
-      <li>[[Ship Navigation|Navigation Control Room]]</li>
-      <li>[[Bridge|Ship Bridge]]</li>
+      <li>[[Mos Eisley]]</li>
+      <li>[[Jawa Sandcrawler]]</li>
+      <li>[[Tusken Raiders]]</li>
+      <li>[[Crashed Escape Pod]]</li>
     </ul>
 </li>
 </ul>
-    </ul>
 </li>
 </ul>
 </ul>
