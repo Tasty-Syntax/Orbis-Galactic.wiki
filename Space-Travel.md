@@ -1,7 +1,9 @@
-## Find a landed HWK-290 spaceship near your world spawn.
+## Summon a HWK-290 spaceship using the ship call beacon that you can craft at a workbench to take you to your hub ship.
 <br>
 
-<img width="1576" height="500" alt="PreviewSpaceship" src="https://github.com/user-attachments/assets/418cb953-c421-4bf0-95ce-c4022ef9b891" />
+<img width="1920" height="1080" alt="Hytale2026-04-11_13-38-19" src="https://github.com/user-attachments/assets/ec18884d-3df3-4c6b-8720-6da71c7c433a" />
+<img width="1920" height="1080" alt="Hytale2026-04-11_13-38-32" src="https://github.com/user-attachments/assets/d51166fb-0389-41bb-8535-33031b3050e0" />
+
 
 
 ## Interact with it to travel to the Planet of [[Ilum|Planet Ilum]]
