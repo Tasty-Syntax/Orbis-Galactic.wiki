@@ -1,4 +1,4 @@
-## Summon a HWK-290 spaceship using the ship call beacon that you can craft at a workbench to take you to your hub ship.
+## Summon a HWK-290 spaceship using the ship call beacon that you can craft at a workbench to take you to your [[Hub Ship|Hub Ship]].
 <br>
 
 <img width="1920" height="500" alt="Hytale2026-04-11_13-38-19" src="https://github.com/user-attachments/assets/ec18884d-3df3-4c6b-8720-6da71c7c433a" />
