@@ -1,6 +1,6 @@
 There are currently 4 active force abilities you can learn and use.
 
-
+<br></br>
 Using force abilities requires posession of a [[Force Holocron]] and acquiring training scrolls, found in random loot chests on [[Tatooine|Planet Tatooine]].
 
 <img width="310" height="114" alt="image" src="https://github.com/user-attachments/assets/e960ee5d-bcf6-4295-b7f4-121d44961ae2" />
