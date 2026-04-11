@@ -3,3 +3,6 @@
  Beneath its frozen surface lies a volatile and geologically active core, where extreme heat and pressure give rise to rare volcanic phenomena within an otherwise glacial environment. These violent interactions between fire and ice are responsible for the formation of Kyber Crystal ore deposits, making Ilum one of the most valuable and dangerous planets in the galaxy.
 
 <img width="2558" height="500" alt="Ilum1" src="https://github.com/user-attachments/assets/253b5fd5-6038-47e4-bacf-2fbbc97a6a51" />
+
+Rarely scattered over the surface of Ilum, travellers have reported finding ancient jedi structures which may hold the key to tapping into the force yourself.
+<img width="1920" height="1080" alt="Hytale2026-04-11_13-57-55" src="https://github.com/user-attachments/assets/47a7974c-16f8-4e3c-81ce-915d6869aa49" />
