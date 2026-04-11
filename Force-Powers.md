@@ -34,4 +34,6 @@ Pushes your Target away from you, holding the ability down increases the amount 
 
 Shoot Force lightning from your hands, dealing damage to a Target in front of you.
 
+## Force Lightning / Force Bleeding
+
 Force Lightning can also be applied to a [[Kyber Crystal|Kyber Crystals]] on the floor to start the process of [[Bleeding|Kyber Crystal Bleeding]]
