@@ -1,4 +1,5 @@
 Using your **Galactic Trade Terminal** located inside of your Galactic Trade Central gives you access to the entirety of the galactic market.
+
 <img width="700" height="300" alt="Hytale2026-04-11_13-40-03" src="https://github.com/user-attachments/assets/90ba6998-d4a9-4941-bd12-22822229b348" />
 
 The Market periodically experiences **Events** modifying prices, causing them to either skyrocket or plummet depending on which event is taking place.
