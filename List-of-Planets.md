@@ -1,3 +1,4 @@
-There is currently 1 Planet implemented:
+There are currently 2 Planets implemented:
 
 - [[Ilum|Planet Ilum]]
+- [[Tatooine|Planet Tatooine]]
