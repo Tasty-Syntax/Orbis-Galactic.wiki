@@ -53,4 +53,9 @@ Table of contents:
 </ul>
 <ul>
   <li>[[Weapons|List of Weapons]]
+    <ul>
+      <li>[[Lightsaber]]</li>
+      <li>[[Blaster]]</li>
+    </ul>
+</li>
 </ul>
