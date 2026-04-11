@@ -13,18 +13,22 @@ Using the [[Force Holocron]] opens a radial menu allowing you to choose a force 
 
 ## Force Jump
 <img width="73" height="70" alt="image" src="https://github.com/user-attachments/assets/5d86df0d-5ba7-4242-b44a-f87e202b079c" />
+
 Launches you forward using the force.
 
 ## Force Pull
 <img width="73" height="70" alt="image" src="https://github.com/user-attachments/assets/5b1903a6-66fa-400d-9587-37da35218960" />
+
 Pulls your Target towards you, holding the ability down increases the amount of Force they are pulled with.
 
 ## Force Push
 <img width="72" height="72" alt="image" src="https://github.com/user-attachments/assets/389b1b72-2dd7-445a-b8fc-121f9988b97c" />
+
 Pushes your Target away from you, holding the ability down increases the amount of Force they are pushed away from you with.
 
 ## Force Lightning
 <img width="73" height="71" alt="image" src="https://github.com/user-attachments/assets/ad983b53-f3b6-4c8a-a284-6bb6b095c436" />
+
 Shoot Force lightning from your hands, dealing damage to a Target in front of you.
 
 Force Lightning can also be applied to a [[Kyber Crystal]] on the floor to start the process of [[Bleeding|Kyber Crystal Bleeding]]
