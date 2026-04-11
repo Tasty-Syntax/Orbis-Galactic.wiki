@@ -21,7 +21,7 @@ Tatooine is a remote, arid desert world defined by its twin suns and relentless 
 <img width="700" height="300" alt="Hytale2026-04-11_13-43-06" src="https://github.com/user-attachments/assets/e11f921e-57b6-4bc1-a86c-1b85f122fb9f" />
 
 
-## [[Jawa Sandcrawlers]]
+## [[Jawa Sandcrawler]]
 <img width="700" height="300" alt="Hytale2026-04-11_13-43-13" src="https://github.com/user-attachments/assets/55da9866-706d-4491-a08b-dc8e301ff490" />
 
 ## [[Tusken Raiders]]
