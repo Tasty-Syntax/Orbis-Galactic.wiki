@@ -5,6 +5,6 @@
 <img width="2558" height="500" alt="Ilum1" src="https://github.com/user-attachments/assets/253b5fd5-6038-47e4-bacf-2fbbc97a6a51" />
 
 
-## Scarcely scattered over the surface of Ilum, there have been reports of ancient jedi structures which may hold the key to tapping into the [[Force Powers|Force]] yourself.
+## Scarcely scattered over the surface of Ilum, there have been reports of ancient jedi structures which may hold the key to tapping into the [[Force|Force Powers]] yourself.
 
 <img width="700" height="300" alt="Hytale2026-04-11_13-57-55" src="https://github.com/user-attachments/assets/47a7974c-16f8-4e3c-81ce-915d6869aa49" />
