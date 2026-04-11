@@ -20,6 +20,11 @@ Table of contents:
 </ul>
 <ul>
   <li>[[Planets|List of Planets]]
+    <ul>
+      <li>[[Planet Ilum|Ilum]</li>
+      <li>[[Planet Tatooine|Tatooine]</li>
+    </ul>
+</li>
 </ul>
 </ul>
 <ul>
