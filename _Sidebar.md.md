@@ -22,6 +22,9 @@ Table of contents:
   <li>[[Planets|List of Planets]]
     <ul>
       <li>[[Ilum|Planet Ilum]]</li>
+<ul>
+      <li>[[Ancient Jedi Temple]]</li>
+    </ul>
   <li>[[Tatooine|Planet Tatooine]]
     <ul>
       <li>[[Mos Eisley]]</li>
