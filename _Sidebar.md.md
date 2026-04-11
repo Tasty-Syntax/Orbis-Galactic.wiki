@@ -22,7 +22,17 @@ Table of contents:
   <li>[[Planets|List of Planets]]
     <ul>
       <li>[[Ilum|Planet Ilum]]</li>
-      <li>[[Tatooine|Planet Tatooine]]</li>
+      <ul>
+  <li>[[Tatooine|Planet Tatooine]]
+    <ul>
+      <li>[[Galactic Trade Central]]</li>
+      <li>[[Crew Quarters]]</li>
+      <li>[[Old Hangar]]</li>
+      <li>[[Ship Navigation|Navigation Control Room]]</li>
+      <li>[[Bridge|Ship Bridge]]</li>
+    </ul>
+</li>
+</ul>
     </ul>
 </li>
 </ul>
