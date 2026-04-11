@@ -1,1 +1,2 @@
 - [[Lightsabers|Lightsaber]]
+- [[Blasters|Blaster]]
