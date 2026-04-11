@@ -10,8 +10,8 @@ Table of contents:
 <ul>
   <li>[[Hub Ship]]
     <ul>
-      <li>[[Galactic Trade Central]]</li>
-      <li>[[Crew Quarters]]</li>
+      <li>[[Mos Eisley]]</li>
+      <li>[[Jawa Sandcrawler]]</li>
       <li>[[Old Hangar]]</li>
       <li>[[Ship Navigation|Navigation Control Room]]</li>
       <li>[[Bridge|Ship Bridge]]</li>
