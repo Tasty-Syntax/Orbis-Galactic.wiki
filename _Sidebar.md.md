@@ -2,10 +2,9 @@
 Table of contents:
 - [[Home|Home]]
 - [[Space Travel|Space Travel]]
-<details>
-[[Hub Ship]]
+- <[[Hub Ship]]>
 [[Bridge]]
-</details>
+</[[Hub Ship]]>
 - [[Planets|List of Planets]]
 - [[Ores|List of Ores]]
 - [[Items|List of Items]]
