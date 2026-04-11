@@ -15,7 +15,17 @@ Tatooine is a remote, arid desert world defined by its twin suns and relentless 
 ## Sand Flats
 <img width="700" height="300" alt="Hytale2026-04-11_13-46-53" src="https://github.com/user-attachments/assets/dee697ee-6977-41d2-9bc5-e0fd9da00f86" />
 
+# Structures
 
-At the heart of its sparse civilization lies Mos Eisley, a lawless spaceport notorious across the galaxy as a hub for smugglers, bounty hunters, and black market dealings. Towering [[Jawa Sandcrawlers]] roam the deserts, operated by nomadic scavengers who harvest and trade salvaged technology from the planet’s wreckage-strewn wastes. Beyond the fringes of settlement, [[Tusken Raiders]] establish hidden camps among the dunes, fiercely territorial and adapted to the brutal environment, often clashing with outsiders who trespass on their land.
+## [[Mos Ei
+<img width="700" height="300" alt="Hytale2026-04-11_13-43-06" src="https://github.com/user-attachments/assets/e11f921e-57b6-4bc1-a86c-1b85f122fb9f" />
+sley]]
 
-Amid this fragile ecosystem, rogue elements of the Galactic Empire still linger, with scattered [[stormtrooper squadrons|Crashed Escape Pod]] operating beyond official command structures. These remnants patrol forgotten outposts or pursue their own agendas, adding an unpredictable layer of danger to an already hostile world. Constant sandstorms, extreme temperature shifts, and the ever-present threat of conflict make Tatooine not only difficult to inhabit, but a volatile refuge for those seeking anonymity at the edge of civilized space.
+## [[Jawa Sandcrawlers]]
+<img width="700" height="300" alt="Hytale2026-04-11_13-43-13" src="https://github.com/user-attachments/assets/55da9866-706d-4491-a08b-dc8e301ff490" />
+
+## [[Tusken Raiders]]
+<img width="700" height="300" alt="Hytale2026-04-11_13-42-34" src="https://github.com/user-attachments/assets/5510a790-9035-4a42-8dfc-5066476583f8" />
+
+## [[Stormtrooper Squadrons|Crashed Escape Pod]]
+<img width="700" height="300" alt="Hytale2026-04-11_13-48-13" src="https://github.com/user-attachments/assets/866e7590-6548-4953-b741-d94fb82533db" />
