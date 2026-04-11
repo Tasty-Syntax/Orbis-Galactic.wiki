@@ -23,7 +23,7 @@ Table of contents:
 </ul>
 </ul>
 <ul>
-  <li>[[Force|Force Powers]]
+  <li>[[The Force|Force Powers]]
 </ul>
 <ul>
   <li>[[Ores|List of Ores]]
