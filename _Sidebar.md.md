@@ -41,6 +41,9 @@ Table of contents:
   <li>[[The Force|Force Powers]]
 </ul>
 <ul>
+  <li>[[Bounty Hunting]]
+</ul>
+<ul>
   <li>[[Ores|List of Ores]]
 </ul>
 </ul>
