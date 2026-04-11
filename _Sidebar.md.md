@@ -13,8 +13,8 @@ Table of contents:
       <li>[[Galactic Trade Central]]</li>
       <li>[[Crew Quarters]]</li>
       <li>[[Old Hangar]]</li>
-      <li>[[Navigation Control Room]]</li>
-      <li>[[Ship Bridge]]</li>
+      <li>[[Navigation Control Room|Ship Navigation]]</li>
+      <li>[[Ship Bridge|Bridge]]</li>
     </ul>
 </li>
 </ul>
