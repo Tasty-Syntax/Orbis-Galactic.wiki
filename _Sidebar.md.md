@@ -10,8 +10,10 @@ Table of contents:
 <ul>
   <li>[[Hub Ship]]
     <ul>
-      <li>[[Hangar]]</li>
-      <li>[[Hangar]]</li>
+      <li>[[Galactic Trade Central]]</li>
+      <li>[[Crew Quarters]]</li>
+      <li>[[Old Hangar]]</li>
+      <li>[[Crew Quarters]]</li>
     </ul>
 </li>
 </ul>
