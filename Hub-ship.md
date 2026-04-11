@@ -21,6 +21,6 @@ Your hub ship comes with several Rooms, mainly:
 # The navigation control room
 <img width="700" height="300" alt="Hytale2026-04-11_13-40-22" src="https://github.com/user-attachments/assets/a297478e-f2f4-4680-af38-55b1150cddf5" />
 
-# The bridge
+# and the [[Ship Bridge|Bridge]]
 <img width="700" height="300" alt="Hytale2026-04-11_13-40-33" src="https://github.com/user-attachments/assets/b390710c-afdb-4101-9894-e822d971c769" />
 
