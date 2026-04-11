@@ -21,8 +21,8 @@ Table of contents:
 <ul>
   <li>[[Planets|List of Planets]]
     <ul>
-      <li>[[Planet Ilum|Ilum]</li>
-      <li>[[Planet Tatooine|Tatooine]</li>
+      <li>[[Planet Ilum|Ilum]]</li>
+      <li>[[Planet Tatooine|Tatooine]]</li>
     </ul>
 </li>
 </ul>
