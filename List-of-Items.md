@@ -6,3 +6,4 @@
 - [[Bounty Board]]
 - [[Saber Forge]]
 - [[Saber Hilt Bench]]
+- [[Durasteel Ingot]]
