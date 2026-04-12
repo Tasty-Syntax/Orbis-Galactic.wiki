@@ -1,14 +1,7 @@
-There are currently 2 variations of Lightsaber hilts in the mod:
+There are currently 3 variations of Lightsaber hilts in the mod:
 
-# Anakin Skywalker Hilt<br>
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/42ff9e29-a4b2-4abd-bfcb-702630dad59e" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/bcf4c03c-2dc5-419b-82db-971a19cb1e07" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/ffaf1021-3442-48bf-a727-9bb986dcf868" />
-
-
-# Luke Skywalker Hilt: <br>
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/e0ce383b-f1a3-4493-ba06-f7e54f2326e3" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/c8a0dcb7-32c5-4f43-a582-99426a084da6" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/0b0fa12e-cf85-4fd3-91d9-8c3bf35aa597" />
-
+# Anakin Skywalker Hilt   |   Luke Skywalker Hilt   |   Darth Maul Hilt: <br>
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/36b57221-1dbb-45bc-90b3-fb7349bb585b" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/ed2ce6fa-2557-45be-9a2d-56445929d159" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/73281ed7-1829-4c18-b93e-b3409bb6ec77" />
 
