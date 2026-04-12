@@ -1,1 +1,6 @@
+[[Lightsabers]] are assembled in the Saber Forge out of 2 Components.
+
+A [[Lightsaber Hilt]] and a [[Kyber Crystal|Kyber Crystals]].
+
+
 <img width="451" height="377" alt="image" src="https://github.com/user-attachments/assets/5fb4f76d-da20-4d7c-82b3-79dae53c0a86" />
