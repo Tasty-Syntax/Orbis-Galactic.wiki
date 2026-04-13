@@ -59,3 +59,7 @@ Table of contents:
     </ul>
 </li>
 </ul>
+<ul>
+  <li>[[R2-D2 Guide|R2-D2]]
+</ul>
+</ul>
