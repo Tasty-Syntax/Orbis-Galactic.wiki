@@ -1,4 +1,4 @@
-## To bleed a [[Kyber Crystal|Kyber Crystals]] throw a crystal of any color other than **white ** or **red** on the ground and select the **Force Lightning** [[Force Power|Force]].
+## To bleed a [[Kyber Crystal|Kyber Crystals]] throw a crystal of any color other than **white ** or **red** on the ground and select the **Force Lightning** [[Force Power|Force Powers]].
 
 <img width="700" height="400" alt="Hytale2026-04-13_09-53-55" src="https://github.com/user-attachments/assets/a760fcbc-f42d-42f7-8fcd-9c72fc44ab1b" />
 
