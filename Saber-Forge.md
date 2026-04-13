@@ -1,4 +1,4 @@
-[[Lightsabers|Lightsaber]] are assembled in the Saber Forge out of 2 Components.
+[[Lightsabers|Lightsaber]] are assembled in the Saber Forge with 2 types of Components.
 
 A [[Lightsaber Hilt|Lightsaber Hilts]] and a [[Kyber Crystal|Kyber Crystals]].
 
