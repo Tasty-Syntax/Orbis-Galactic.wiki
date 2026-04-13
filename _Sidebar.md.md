@@ -44,6 +44,14 @@ Table of contents:
   <li>[[Bounty Hunting]]
 </ul>
 <ul>
+  <li>Vendors
+    <ul>
+      <li>[[Scrap Trader]]</li>
+      <li>[[Jabba]]</li>
+    </ul>
+</li>
+</ul>
+<ul>
   <li>[[Ores|List of Ores]]
 </ul>
 </ul>
