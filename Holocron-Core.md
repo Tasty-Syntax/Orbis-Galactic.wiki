@@ -1,6 +1,6 @@
-The Holocron Core is used to craft a [Force-Holocron](https://github.com/Tasty-Syntax/Orbis-Galactic/wiki/Force-Holocron).
-
 <img width="71" height="73" alt="image" src="https://github.com/user-attachments/assets/dbc93618-4896-414a-a1de-4237e271cfa7" />
+
+The Holocron Core is used to craft a [Force-Holocron](https://github.com/Tasty-Syntax/Orbis-Galactic/wiki/Force-Holocron).
 
 # NPC Trading
 To obtain the Holocron core visit a [[Jabba|Jabba]] in [[Mos-Eisley|Mos-Eisley]] and purchase it for `13` Gold Galactic Credits.
