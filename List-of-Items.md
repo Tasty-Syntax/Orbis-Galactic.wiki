@@ -1,4 +1,4 @@
-This section gives the important Orbis Galactic items their own pages so players can jump straight to what they need.
+This section provides an overview of the key items available in Orbis Galactic.
 
 ## Progression items
 - [[Memory Crystal]]
