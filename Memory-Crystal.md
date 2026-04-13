@@ -1,3 +1,5 @@
+<img width="73" height="72" alt="image" src="https://github.com/user-attachments/assets/31d47ce9-3f45-40b2-a7e4-a15cafe0bc05" />  
+
 The Memory Crystal is used to craft a [Force-Holocron](https://github.com/Tasty-Syntax/Orbis-Galactic/wiki/Force-Holocron).
 
 # Crafting
