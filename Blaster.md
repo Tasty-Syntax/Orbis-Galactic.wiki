@@ -7,6 +7,6 @@
 
 ***
 
-## DC-15A | Damage: 15 | Can be bought at the [[Cantina]] on [[Tatooine|Planet Tatooine]]
+## DC-15A | Damage: 15 | Can be bought in [[Mos Eisley]] on [[Tatooine|Planet Tatooine]]
 
 <img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/ec31e6ca-6541-49ef-be75-11dfd3cef3ae" />
