@@ -9,7 +9,7 @@ Inside of the Saber Forge you can choose a Hilt to assemble your sword with in t
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/9fbb28ef-9880-4af9-810c-9a9ac2cfbc0f" />
 
-The second tab allows you to pick a lightsaber crystal which then requires the matching [[Kyber Crystal|Kyber Crystals]]
+The second tab allows you to pick a [[Kyber Crystal|Kyber Crystals]] which then requires the matching [[Kyber Crystal|Kyber Crystals]]
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/986e03ac-43c7-46dd-a095-c273d3fc770d" />
 
