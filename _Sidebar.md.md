@@ -5,7 +5,7 @@ Table of contents:
   <li>[[Home]]
 </ul>
 <ul>
-  <li>[[Space Travel|Space Travel]]
+  <li>[[Get Started]]
 </ul>
  <ul>
   <li>[[Hub Ship]]
