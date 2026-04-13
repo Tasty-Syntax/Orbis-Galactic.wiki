@@ -18,3 +18,5 @@ Smelt it in a Furnace using:
 
 - `3` Iron Bars
 - `1` Charcoal
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f603d541-50cd-4bb3-bc4e-96f24a2cae9d" />
