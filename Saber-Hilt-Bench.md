@@ -5,4 +5,4 @@ The Saber hilt bench can be crafted at a regular Workbench which has been upgrad
 
 <img width="700" height="400" alt="Hytale2026-04-12_22-51-51" src="https://github.com/user-attachments/assets/cbf95a91-ede5-42f6-b496-71d45ed350d2" />
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/8135385e-3996-418a-999b-0aaa54e9e13d" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/b4e0c4bb-b539-4b7b-88d4-56e796477ef3" />
