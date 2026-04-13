@@ -1,8 +1,9 @@
 This section provides an overview of the key items available in Orbis Galactic.
 
 ## Progression items
-- [[Memory Crystal]]
 - [[Force Holocron]]
+- [[Memory Crystal]]
+- [[Holocron Core]]
 - [[Broken Force Holocron]]
 - [[Kyber Crystals|Kyber Crystals]]
 
