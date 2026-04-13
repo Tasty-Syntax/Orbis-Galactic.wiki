@@ -10,6 +10,6 @@ There are currently 3 variations of Lightsaber hilts in the mod:
 
 
 
-<img width="256" height="200" alt="image" src="https://github.com/user-attachments/assets/73281ed7-1829-4c18-b93e-b3409bb6ec77" />
+<img width="256" height="225" alt="image" src="https://github.com/user-attachments/assets/73281ed7-1829-4c18-b93e-b3409bb6ec77" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f44049f7-e9e4-4d20-b216-ecc3af46398a" />
 
