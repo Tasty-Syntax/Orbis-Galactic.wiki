@@ -3,7 +3,7 @@
 A [[Lightsaber Hilt|Lightsaber Hilts]] and a [[Kyber Crystal|Kyber Crystals]].
 
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/5fb4f76d-da20-4d7c-82b3-79dae53c0a86" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/5fb4f76d-da20-4d7c-82b3-79dae53c0a86" />
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/9fbb28ef-9880-4af9-810c-9a9ac2cfbc0f" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/986e03ac-43c7-46dd-a095-c273d3fc770d" />
