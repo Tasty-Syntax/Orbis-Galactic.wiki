@@ -1,5 +1,5 @@
 The Saber hilt bench can be crafted at a regular Workbench which has been upgraded to **at least level 2**
-All lightsabers use [[Durasteel]], a compound of charcoal and iron.
+All lightsabers use [[Durasteel|Durasteel Ingot]], a compound of charcoal and iron.
 
 <img width="708" height="413" alt="image" src="https://github.com/user-attachments/assets/dc55035d-880c-46f2-af62-249bc2eff3c5" />
 
