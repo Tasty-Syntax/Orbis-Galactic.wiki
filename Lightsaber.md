@@ -4,6 +4,15 @@
 
 ## Full Lightsabers can be assembled at the [[Saber Forge]]
 
+# Keybinds
+`Ability 1` (Default: Q) - Throw an active lightsaber
+
+`Ability 2` (Default: E) - Activate/Deactivate the lightsaber
+### For Maul double sabers:
+
+Hold `Ability 2` (Default: E) - Split your double saber into two daggers and back!
+
+
 # Blue Lightsaber (Anakin Version)   |   Blue Lightsaber (Luke Version)   |   Blue Lightsaber (Maul Version)
 <br>
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/bcf4c03c-2dc5-419b-82db-971a19cb1e07" />
