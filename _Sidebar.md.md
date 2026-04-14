@@ -6,9 +6,6 @@ Table of contents:
 </ul>
 <ul>
   <li>[[Get Started]]
-    <ul>
-      <li>[[Commands]]</li>
-    </ul>
 </ul>
  <ul>
   <li>[[Hub Ship]]
@@ -45,6 +42,9 @@ Table of contents:
 </ul>
 <ul>
   <li>[[Bounty Hunting]]
+</ul>
+<ul>
+<li>[[Commands]]</li>
 </ul>
 <ul>
   <li>Vendors
