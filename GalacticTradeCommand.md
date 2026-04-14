@@ -1,4 +1,5 @@
-# Coming to Orbis Galactic 1.5.1
+# Coming to Orbis Galactic in version 1.5.1!
+
 
 `/ogtrade` is an admin command for inspecting and managing the galactic trade market.
 
