@@ -1,5 +1,8 @@
 # Welcome to the Orbis-Galactic wiki!
-Orbis-Galactic - A Hytale Star Wars Universe and Lightsaber mod. Travel to planets from the star wars universe, visit familiar places, accept bounties, use lightsabers to aid you in your quest to explore the star wars universe.
+Orbis-Galactic - A Hytale Star Wars Universe and Lightsaber mod. 
+
+Travel to planets from the star wars universe, visit familiar places, accept bounties, use lightsabers to aid you in your quest to explore the star wars universe.
+
 <img width="540" height="300" alt="_Thumbnail2" src="https://github.com/user-attachments/assets/c92d7cfa-e11a-4d95-aecd-58c21494c863" />
 
 Link to the the **Orbis Galactic 1.5** trailer: https://www.youtube.com/watch?v=prqvas3FucU
