@@ -1,5 +1,8 @@
-# Coming to Orbis Galactic in version 1.5.1!
+# GalacticTradeCommand
 
+User guide for the `/ogtrade` command.
+
+## Purpose
 
 `/ogtrade` is an admin command for inspecting and managing the galactic trade market.
 
@@ -15,7 +18,7 @@
   Shows whether trading is enabled, the current market cycle, the next tick timer, active item count, tracked item count, and event status.
 - `active [page]`
   Lists active market offers. The default page is `1`.
-- `item <itemId>`
+- `item info <itemId>`
   Shows detailed market information for one item.
 - `refresh`
   Forces the market to refresh immediately.
@@ -30,7 +33,7 @@
 /ogtrade status
 /ogtrade active
 /ogtrade active 2
-/ogtrade item Soil_Dirt
+/ogtrade item info Soil_Dirt
 /ogtrade refresh
 ```
 
