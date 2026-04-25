@@ -4,6 +4,8 @@ The Force-Holocron can be used to select a [Force-Power](https://github.com/Tast
 Use your `Seconday`-Action **(Default: "Right Click")** to open up a radial menu of Force-Powers.
 
 # Crafting
+Link to the video Tutorial: https://youtu.be/RQaT7EJowWM
+
 To craft the Force-Holocron, first you need to accquire all required components.
 
 - [Broken Force Holocron](https://github.com/Tasty-Syntax/Orbis-Galactic/wiki/Broken-Force-Holocron)
