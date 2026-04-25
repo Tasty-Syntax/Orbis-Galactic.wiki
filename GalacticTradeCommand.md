@@ -1,8 +1,3 @@
-# GalacticTradeCommand
-
-User guide for the `/ogtrade` command.
-
-## Purpose
 
 `/ogtrade` is an admin command for inspecting and managing the galactic trade market.
 
