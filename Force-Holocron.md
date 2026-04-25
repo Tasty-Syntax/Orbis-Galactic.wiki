@@ -1,7 +1,7 @@
 <img width="72" height="70" alt="image" src="https://github.com/user-attachments/assets/8277ee14-ec0a-4eff-83d9-731f083d495c" />  
 
 The Force-Holocron can be used to select a [Force-Power](https://github.com/Tasty-Syntax/Orbis-Galactic/wiki/Force-Powers#available-force-powers).  
-Use your `Seconday`-Action to open up a radial menu of Force-Powers.
+Use your `Seconday`-Action **(Default: "Right Click")** to open up a radial menu of Force-Powers.
 
 # Crafting
 To craft the Force-Holocron, first you need to accquire all required components.
