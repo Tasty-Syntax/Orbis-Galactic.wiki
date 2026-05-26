@@ -19,6 +19,5 @@ Smelt it in a Furnace using:
 - `3` Iron Bars
 - `3` Soil Ash
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/e1bdf314-edeb-470d-9065-450d868e50c7" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/7d636d14-0307-499d-b0e7-f59fab333848" />
 
