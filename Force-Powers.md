@@ -2,7 +2,7 @@ There are currently 4 active force abilities you can learn and use.
 
 Using force abilities requires posession of a [[Force Holocron]] and acquiring training scrolls, found in random loot chests on [[Tatooine|Planet Tatooine]].
 
-The [[Force Holocron]] can also be put in your off-hand and the currently active force power can be activated using **Ability 3** (Default: R)
+The [[Force Holocron]] can also be put in your off-hand and the currently active force power can be activated using **Sneak** + **Ability 1** (Default: Q)
 
 <img width="310" height="114" alt="image" src="https://github.com/user-attachments/assets/e960ee5d-bcf6-4295-b7f4-121d44961ae2" />
 
