@@ -7,10 +7,10 @@
 # Keybinds
 `Ability 1` (Default: Q) - Throw an active lightsaber
 
-`Ability 2` (Default: E) - Activate/Deactivate the lightsaber
+`Ability 4` (Default: H) - Activate/Deactivate the lightsaber
 ### For Maul double sabers:
 
-Hold `Ability 2` (Default: E) - Split your double saber into two daggers and back!
+Hold `Ability 4` (Default: H) - Split your double saber into two daggers and back!
 
 
 # Blue Lightsaber (Anakin Version)   |   Blue Lightsaber (Luke Version)   |   Blue Lightsaber (Maul Version)
